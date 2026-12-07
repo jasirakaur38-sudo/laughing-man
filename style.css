@@ -1,3 +1,4 @@
+
 #box{
     width: 500px;
     height: 400px;
@@ -11,8 +12,16 @@
     height: 50px;
     position: absolute;
     background-color: red;
-    border: 3PX solid black;
+    border: 3px solid black;
 }
+
 h1{
     text-align: center;
+}
+
+.square{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border: 3px solid black;
 }
